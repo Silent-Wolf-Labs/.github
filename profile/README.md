@@ -8,6 +8,14 @@ The projects here may span different problem spaces, but they share the same goa
 
 ## Projects
 
+### Proved network code in Rattle
+
+Experimental projects in [Anthropic's Rattle](https://github.com/anthropics/rattle), a language whose programs build only if they are proved to do what they say. They are unofficial, and not for production use.
+
+- [rattle-gtpu](https://github.com/Silent-Wolf-Labs/rattle-gtpu): wraps and unwraps GTP-U, the tunnel that carries user data in 4G and 5G networks.
+- [rattle-pcap](https://github.com/Silent-Wolf-Labs/rattle-pcap): reads classic pcap files.
+- [swl-rattle](https://github.com/Silent-Wolf-Labs/swl-rattle): a ready-built Rattle compiler for x86-64 Linux, so that you don't have to build it for hours.
+
 ### [dependency-upgrade-audit](https://github.com/Silent-Wolf-Labs/dependency-upgrade-audit)
 
 Tools for auditing dependencies and planning safe upgrades.
