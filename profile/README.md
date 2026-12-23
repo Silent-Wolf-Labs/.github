@@ -12,7 +12,7 @@ The projects here may span different problem spaces, but they share the same goa
 
 Experimental projects in [Anthropic's Rattle](https://github.com/anthropics/rattle), a language whose programs build only if they are proved to do what they say. They are unofficial, and not for production use.
 
-- [rattle-gtpu-comparison](https://github.com/Silent-Wolf-Labs/rattle-gtpu-comparison): wraps and unwraps GTP-U, the tunnel that carries user data in 4G and 5G networks.
+- [rattle-gtpu-comparison](https://github.com/Silent-Wolf-Labs/rattle-gtpu-comparison): compares Rattle with C and Rust, using a small GTP-U encoder and decoder.
 - [rattle-pcap](https://github.com/Silent-Wolf-Labs/rattle-pcap): reads classic pcap files.
 - [swl-rattle](https://github.com/Silent-Wolf-Labs/swl-rattle): a ready-built Rattle compiler for x86-64 Linux, so that you don't have to build it for hours.
 
